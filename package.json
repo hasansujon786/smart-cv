@@ -3,16 +3,16 @@
   "version": "1.6.2",
   "main": "node_modules/expo/AppEntry.js",
   "scripts": {
-    "start": "npx expo start",
-    "dev": "npx expo start",
+    "start": "node init && npx expo start",
+    "dev": "node init && npx expo start",
     "android": "npx expo start --android",
     "ios": "npx expo start --ios",
     "web": "expo start --web",
-    "build": "eas build --profile development --platform android",
-    "build-pod": "eas build --platform android",
-    "build-pre": "eas build --profile preview --platform android",
-    "start:pdf": "cd pdf-templates && vite",
-    "build:pdf": "cd pdf-templates && vite build"
+    "build": "node init && eas build --profile development --platform android",
+    "build-pod": "node init && eas build --platform android",
+    "build-pre": "node init && eas build --profile preview --platform android",
+    "start:pdf": "node init && cd pdf-templates && vite",
+    "build:pdf": "node init && cd pdf-templates && vite build"
   },
   "dependencies": {
     "@bildau/rn-pdf-reader": "^4.2.7",
